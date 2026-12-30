@@ -80,3 +80,9 @@
 .portrait-stage .portrait-wrap{width:min(290px,100%);min-width:0;max-width:100%;height:auto;aspect-ratio:auto}
 .portrait-stage .portrait-wrap img{width:100%;height:auto;object-fit:contain;object-position:center}
 @media(max-width:600px){.portrait-stage{height:auto}.portrait-stage .portrait-wrap{height:auto}}
+
+/* Keep each school photo flush with its own caption at every width. */
+.education-grid > article { display: flex; flex-direction: column; height: auto; gap: 0; }
+.education-grid > article > img { display: block; width: 100%; height: auto; max-height: none; margin: 0; padding: 0; }
+.education-grid > article > div { flex: 1; height: auto; min-height: 160px; margin: 0; }
+@media (max-width: 600px) { .education-grid > article > div { min-height: 145px; } }
